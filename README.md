@@ -28,9 +28,10 @@ This project explores the **Air Quality Dataset** from the **UCI Machine Learnin
 | **MAE** | 0.460 |
 | **MSE** | 0.493 |
 
-📈 **Interpretación:**  
+**Interpretación:**  
 El modelo logra una predicción razonable del nivel de CO(GT), aunque con un margen de error moderado.  
 El valor de R² ≈ 0.5 indica que el modelo explica cerca del 50% de la variabilidad de los datos, lo cual es aceptable para un problema ambiental con alta variabilidad externa.
+Habría que probar con validación cuzada para ver si cambia el resultado.
 
 ---
 
@@ -53,6 +54,4 @@ El valor de R² ≈ 0.5 indica que el modelo explica cerca del 50% de la variabi
 2. Ábrelo con **Google Colab**.  
 3. Asegúrate de tener las librerías necesarias ejecutando:
    
-   !pip install pandas numpy matplotlib seaborn scikit-learn
-
-Nota: Documento elaborado con ayuda de IA basado en note book de trabajo y ajustado a la necesidad.
+De ser necesario: !pip install pandas numpy matplotlib seaborn scikit-learn
